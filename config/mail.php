@@ -36,6 +36,9 @@ return [
     */
 
     'mailers' => [
+        'gmail-api' => [
+        'transport' => 'gmail-api',
+        ],
 
         'smtp' => [
             'transport' => 'smtp',
