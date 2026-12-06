@@ -10,7 +10,7 @@ use App\Models\ProjectListing;
 use App\Models\Skill;
 
 Route::get('/', function () {
-    return view('welcome');
+    return redirect()->route('login');
 });
 
 Route::get('/dashboard', function () {
