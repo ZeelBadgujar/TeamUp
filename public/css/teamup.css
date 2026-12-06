@@ -1,0 +1,182 @@
+
+/* =================================
+   TeamUp - Ivory & Forest Green
+================================= */
+
+:root {
+    --teamup-ivory: #F7F5EF;
+    --teamup-forest: #234B3A;
+    --teamup-forest-dark: #19392C;
+    --teamup-sage: #A8BDA9;
+    --teamup-sage-light: #E8EEE7;
+    --teamup-charcoal: #292D2A;
+    --teamup-muted: #747B75;
+    --teamup-white: #FFFFFF;
+
+    /* Bootstrap primary colour */
+    --bs-primary: #234B3A;
+    --bs-primary-rgb: 35, 75, 58;
+    --bs-link-color: #234B3A;
+    --bs-link-hover-color: #19392C;
+}
+
+/* General page styling */
+
+body {
+    background-color: var(--teamup-ivory);
+    color: var(--teamup-charcoal);
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body.bg-light {
+    background-color: var(--teamup-ivory) !important;
+}
+
+/* Navbar */
+
+.navbar {
+    background-color: var(--teamup-forest) !important;
+    padding-top: 14px;
+    padding-bottom: 14px;
+}
+
+.navbar-brand {
+    font-size: 1.4rem;
+    letter-spacing: 0.3px;
+}
+
+/* Page headings */
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--teamup-charcoal);
+}
+
+.text-muted {
+    color: var(--teamup-muted) !important;
+}
+
+/* Cards */
+
+.card {
+    background-color: var(--teamup-white);
+    border: 1px solid #E8E6DF;
+    border-radius: 12px;
+}
+
+.card.shadow-sm {
+    box-shadow: 0 3px 12px rgba(35, 75, 58, 0.06) !important;
+}
+
+/* Buttons */
+
+.btn-primary {
+    background-color: var(--teamup-forest);
+    border-color: var(--teamup-forest);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: var(--teamup-forest-dark);
+    border-color: var(--teamup-forest-dark);
+}
+
+.btn-outline-primary {
+    color: var(--teamup-forest);
+    border-color: var(--teamup-forest);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--teamup-forest);
+    border-color: var(--teamup-forest);
+    color: var(--teamup-white);
+}
+
+/* Forms */
+
+.form-control,
+.form-select {
+    border: 1px solid #D9DED7;
+    border-radius: 8px;
+    padding: 10px 12px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--teamup-sage);
+    box-shadow: 0 0 0 0.2rem rgba(35, 75, 58, 0.12);
+}
+
+/* Badges */
+
+.badge.bg-primary {
+    background-color: var(--teamup-forest) !important;
+}
+
+.badge.bg-success {
+    background-color: #DDEBDD !important;
+    color: #245535 !important;
+}
+
+.badge.bg-danger {
+    background-color: #F5E1DE !important;
+    color: #963D35 !important;
+}
+
+/* Alerts */
+
+.alert {
+    border-radius: 10px;
+}
+
+/* Pagination */
+
+.pagination {
+    gap: 4px;
+}
+
+.page-link {
+    color: var(--teamup-forest);
+    border-radius: 6px;
+}
+
+.page-item.active .page-link {
+    background-color: var(--teamup-forest);
+    border-color: var(--teamup-forest);
+}
+
+.page-link:hover {
+    color: var(--teamup-forest-dark);
+    background-color: var(--teamup-sage-light);
+}
+
+/* Links */
+
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--teamup-forest-dark);
+}
+
+/* Responsive spacing */
+
+@media (max-width: 768px) {
+    .navbar .container {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+}
+/* Authentication branding */
+
+.teamup-brand {
+    color: var(--teamup-forest);
+    letter-spacing: -1px;
+    font-size: 2rem;
+}
+
+.teamup-tagline {
+    color: var(--teamup-muted);
+    font-weight: 400;
+    font-size: 0.9rem;
+}
